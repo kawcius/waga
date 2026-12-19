@@ -1,0 +1,6 @@
+{
+  "appId": "pl.local.wagakalendarz",
+  "appName": "Waga — kalendarz",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
