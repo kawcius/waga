@@ -1,6 +1,6 @@
 {
-  "appId": "pl.local.wagakalendarz",
-  "appName": "Waga — kalendarz",
+  "appId": "pl.kawci.waga",
+  "appName": "KAWCI — Waga",
   "webDir": "dist",
   "bundledWebRuntime": false
 }
